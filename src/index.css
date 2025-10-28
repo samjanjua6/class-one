@@ -1,0 +1,9 @@
+.btn{
+  padding: 10px 20px;
+  background-color: royalblue;
+  margin: 10px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: white ;
+}
